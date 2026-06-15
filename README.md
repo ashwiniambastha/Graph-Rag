@@ -13,7 +13,7 @@ PDF → PyMuPDF Loader → Text Chunks
                             │
               ┌─────────────┴─────────────┐
               ▼                           ▼
-     OpenAI Embeddings         LLMGraphTransformer
+     GOOGle Embeddings         LLMGraphTransformer
      Neo4j Vector Index         Neo4j Property Graph
               │                           │
               └─────────────┬─────────────┘
@@ -40,7 +40,7 @@ PDF → PyMuPDF Loader → Text Chunks
 | Workflow | `langgraph` — `StateGraph` |
 | Cypher Q&A | `langchain-neo4j` — `GraphCypherQAChain` |
 | Evaluation | `ragas` |
-| LLM | `langchain-openai` — GPT-4o / GPT-4o-mini |
+| LLM | `langchain-groq` — GPT-4o / GPT-4o-mini |
 
 ---
 
@@ -53,7 +53,7 @@ pip install -r requirements.txt
 
 **2. Configure `.env`**
 ```env
-OPENAI_API_KEY=sk-...
+Groq_API_KEY=sk-...
 NEO4J_URI=bolt://localhost:7687
 NEO4J_USERNAME=neo4j
 NEO4J_PASSWORD=your-password
@@ -100,8 +100,7 @@ ask_graphrag("What mitigation strategies are discussed?")
 
 - Python ≥ 3.12
 - Neo4j ≥ 5.11 (vector index support)
-- OpenAI API key
+- Groq API key
 
 ---
 
-*KrishAI Technologies — Senior AI Consultant | 2026*
