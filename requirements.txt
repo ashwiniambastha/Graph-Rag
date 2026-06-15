@@ -20,6 +20,8 @@ llama-index-embeddings-google-genai
 llama-index-llms-anthropic
 llama-index-llms-ollama
 llama-parse
+langchain-huggingface 
+
 
 # ── Graph Database ───────────────────────────────────────────
 neo4j
